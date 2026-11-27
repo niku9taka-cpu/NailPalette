@@ -1,0 +1,11 @@
+.delete-entry, [data-action="delete-recipe"] {
+  color: #912b47;
+  background: #fff4f6;
+  border: 1px solid #ead0d7;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+.delete-entry { justify-self: start; }
+.delete-link { color: #912b47; }
+

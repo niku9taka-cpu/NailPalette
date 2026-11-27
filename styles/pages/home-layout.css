@@ -1,0 +1,5 @@
+@media(min-width:781px){.hero-copy{display:contents}.hero{display:block;position:relative}.hero .photo{min-height:0;height:clamp(310px,38vw,460px)}.hero-copy>.eyebrow,.hero-name,.hero-copy>.date,.palette{margin-left:26px;margin-right:26px}.hero-copy>.eyebrow{display:block;margin-top:21px}.hero-name{font-size:48px;margin-top:6px;margin-bottom:7px}.palette{margin-bottom:23px}}
+body{background:#edd}
+.colors{flex-wrap:nowrap;overflow-x:auto;align-items:center;padding-bottom:5px}
+.colors .color{white-space:nowrap;flex-shrink:0}
+.colors strong,.ratio-colon{color:var(--accent)}
