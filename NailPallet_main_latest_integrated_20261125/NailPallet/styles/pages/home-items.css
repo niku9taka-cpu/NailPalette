@@ -1,0 +1,5 @@
+
+.used-items{max-width:100%;min-width:0;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;overscroll-behavior-x:contain;padding:3px 3px 8px}
+.used-items .used-item{scroll-snap-align:start}
+.used-recipe{padding:0;appearance:none}
+.used-recipe:focus-visible{outline-offset:-3px}

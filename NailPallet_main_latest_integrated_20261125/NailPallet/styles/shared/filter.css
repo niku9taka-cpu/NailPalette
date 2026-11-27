@@ -1,0 +1,4 @@
+.filter-bar{display:flex;align-items:start;gap:10px;flex-wrap:wrap}
+.favorite-filter{border:1px solid var(--line)}
+.favorite-filter[aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent)}
+

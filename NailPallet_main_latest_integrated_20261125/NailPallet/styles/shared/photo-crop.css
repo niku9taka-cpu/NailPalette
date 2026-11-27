@@ -1,0 +1,14 @@
+#photo-crop { width: min(470px, calc(100% - 28px)); }
+#photo-crop .dialog-head button { border: 0; background: none; font-size: 24px; }
+#crop-preview {
+  display: block;
+  width: min(100%, 360px, 48vh);
+  height: auto;
+  margin: 12px auto;
+  border-radius: 10px;
+  touch-action: none;
+  cursor: grab;
+}
+#crop-preview:active { cursor: grabbing; }
+.crop-zoom { display: flex; gap: 10px; align-items: center; justify-content: center; margin: 0 0 14px; }
+.crop-zoom input { width: min(65%, 240px); accent-color: var(--accent); }

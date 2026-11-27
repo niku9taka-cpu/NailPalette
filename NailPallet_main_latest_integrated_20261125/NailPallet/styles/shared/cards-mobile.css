@@ -1,0 +1,6 @@
+@media (max-width: 780px) {
+  .display-cards { --card-gap: 8px; }
+  .display-cards .tile .label { padding-inline: 4px; font-size: 11px; }
+  .display-cards .tile .tags { padding-inline: 4px; }
+}
+

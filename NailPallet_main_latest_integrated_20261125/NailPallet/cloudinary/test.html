@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloudinary 直接アップロード確認</title>
+  <script defer src="config.js"></script>
+  <script defer src="cloudinary-upload.js"></script>
+  <script defer src="test.js"></script>
+  <style>
+    body { font: 16px system-ui, sans-serif; max-width: 680px; margin: 32px auto; padding: 0 16px; overflow-wrap: anywhere; }
+    img { display:block; max-width:100%; height:auto; margin-top:16px; }
+    button { margin:12px 0; padding:8px 14px; }
+  </style>
+</head>
+<body>
+  <h1>Cloudinary 接続テスト</h1>
+  <p>画像を実際にCloudinaryへ保存します。Firestoreには登録しません。</p>
+  <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp">
+  <button id="uploadBtn" type="button">アップロード</button>
+  <p id="status" role="status"></p>
+  <div id="preview"></div>
+</body>
+</html>
