@@ -1,8 +1,0 @@
-.hero-copy, .palette { min-width: 0; }
-.palette-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
-.palette-controls { display: flex; gap: 6px; }
-.palette-controls[hidden] { display: none; }
-.palette-controls button { padding: 4px 10px; }
-.palette-controls button:disabled { opacity: .45; cursor: default; }
-.used-items { width: 100%; }
-.used-item img { -webkit-user-drag: none; }
