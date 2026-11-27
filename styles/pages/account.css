@@ -1,0 +1,8 @@
+.account-bar{max-width:1340px;margin:auto;padding:10px 42px 0;display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--soft)}
+.account-label{overflow-wrap:anywhere;min-width:0}
+.account-buttons{display:flex;gap:6px;flex-wrap:wrap}
+.account-buttons button{font-size:12px;padding:7px 10px}
+.account-bar .auth-message:not(:empty){flex-basis:100%;text-align:right}
+#cloud-status{max-width:1340px;margin:8px auto 0;padding:0 42px;font-size:12px}
+#cloud-status[data-error=true]{color:#912b47}
+@media(max-width:780px){.account-bar{padding:10px 16px 0;justify-content:flex-start}.account-bar .auth-message:not(:empty){text-align:left}#cloud-status{padding:0 16px}}
